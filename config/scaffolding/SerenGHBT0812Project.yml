@@ -7,3 +7,16 @@ packages:
   gitUrl: https://github.com/ArtiKhareNew
   gitUsername: ArtiKhareNew
   gitBranch: main
+services:
+- serviceName: project.serenghbt0812.integrations:gcd
+  packages:
+  - name: SerenGHBT0812Project
+    version: "1.0"
+- serviceName: pub.date:getCurrentDate
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1406
+- serviceName: project.serenghbt0812.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: SerenGHBT0812Project
+    version: "1.0"
